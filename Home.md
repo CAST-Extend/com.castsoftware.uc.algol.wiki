@@ -34,6 +34,8 @@ If your application contains Algol 68 application source code and you want to vi
 
 Use Cases of Extension:
 - Function Point Counting
+- Application Discovery
+- Imaging
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
