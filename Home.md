@@ -103,7 +103,7 @@ The source code for Base SAS Programs need to be delivered with the following fi
 <a name="analysis"></a>
 ## Analysis processing
 
-Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Base SAS from the technology list.
+Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting ALGOL from the technology list.
 
 ## Checks to be performed upon analysis
 
