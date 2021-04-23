@@ -93,7 +93,7 @@ Simply right click the "combined group" schema and then select Manage Extensions
 ## Source preparation and analysis configuration instructions
 
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
-The source code for Base SAS Programs need to be delivered with the following file extensions:
+The source code for Algol Programs need to be delivered with the following file extensions:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
