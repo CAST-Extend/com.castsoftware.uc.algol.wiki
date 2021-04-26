@@ -113,6 +113,8 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
+<a name="objects"></a>
+
 The following objects will be displayed in CAST Enlighten.
 
 * ALGOLProcedure
