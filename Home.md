@@ -113,17 +113,19 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
+#List of custom objects
 <a name="objects"></a>
 
 The following objects will be displayed in CAST Enlighten.
 
-* ALGOLProcedure
-* ALGOLExternalProcedure
-* ALGOLProgram
-* ALGOLIdentifier
-* ALGOLLibrary
-* ALGOLLibraryOuterBlock
-* ALGOLBlock
+| Object Type       |                                                      
+| ALGOLProcedure    |
+| ALGOLExternalProcedure|
+| ALGOLProgram|
+| ALGOLIdentifier|
+| ALGOLLibrary|
+| ALGOLLibraryOuterBlock|
+| ALGOLBlock|
 
 ![Au Content](https://github.com/CAST-Extend/com.castsoftware.uc.algol1/blob/main/AU%20ContentJPG.JPG)
 
@@ -131,7 +133,6 @@ The following objects will be displayed in CAST Enlighten.
 This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
-
 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
