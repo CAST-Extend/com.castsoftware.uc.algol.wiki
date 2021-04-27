@@ -111,9 +111,9 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 
 <a name="expect"></a>
-# What results can you expect?
+## What results can you expect?
 
-#List of custom objects
+## List of custom objects
 <a name="objects"></a>
 
 The following objects will be displayed in CAST Enlighten.
