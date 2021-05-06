@@ -118,18 +118,17 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 The following objects will be displayed in CAST Enlighten.
 
-| Object Type       |                                                      
-| ALGOLProcedure    |
-| ALGOLExternalProcedure|
-| ALGOLProgram|
-| ALGOLIdentifier|
-| ALGOLLibrary|
-| ALGOLLibraryOuterBlock|
-| ALGOLBlock|
+| Object Type       | Description     |  
+| ----------------|:----------------|
+| ALGOL Procedure | ALGOL Procedure  | 
+| ALGOL External Procedure | ALGOL External Procedure  | 
+| ALGOL Program | ALGOL Program  | 
+| ALGOL Identifier| ALGOL Identifier  | 
+| ALGOL Library| ALGOL Library  | 
+| ALGOL Library Outer Block| ALGOL Library Outer Block  | 
+| ALGOL Block| ALGOL Block  | 
 
 ![Au Content](https://github.com/CAST-Extend/com.castsoftware.uc.algol1/blob/main/AU%20ContentJPG.JPG)
-
-
 This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
